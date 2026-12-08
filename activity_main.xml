@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:id="@+id/setup" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textSize="15sp"/>
+    <Button android:id="@+id/enable" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="1. Turn on phone control"/>
+    <EditText android:id="@+id/apiKey" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="2. Anthropic API key"
+        android:inputType="textPassword"/>
+    <Button android:id="@+id/speak" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="3. Speak a command"/>
+    <EditText android:id="@+id/typed" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="...or type a command"
+        android:imeOptions="actionGo" android:inputType="text"/>
+    <TextView android:id="@+id/log" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="16dp"
+        android:textSize="14sp"/>
+</LinearLayout>
+</ScrollView>
